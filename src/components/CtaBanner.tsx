@@ -29,8 +29,8 @@ export function CtaBanner({
             `Free to download with a ${siteConfig.freeTrialDays}-day free trial. After the trial, make a one-time purchase to keep it all unlocked. No account, no ads, no subscription.`}
         </p>
         <div className={withBadge("mt-7 flex items-start justify-center gap-3", "mt-7 flex justify-center")}>
-          <GooglePlayButton lazy compact={showAppStoreBadge} />
           <AppStoreBadge lazy compact />
+          <GooglePlayButton lazy compact={showAppStoreBadge} />
         </div>
         {iphoneListingLive ? null : <p className="mt-3 text-xs text-muted">{iphoneSoonText}</p>}
       </div>
@@ -44,8 +44,8 @@ export function HeroCta() {
     <div className="flex flex-col items-start gap-3">
       {withBadge(
         <div className="flex items-start gap-3">
-          <GooglePlayButton compact={showAppStoreBadge} />
           <AppStoreBadge compact />
+          <GooglePlayButton compact={showAppStoreBadge} />
         </div>,
         <GooglePlayButton />,
       )}
