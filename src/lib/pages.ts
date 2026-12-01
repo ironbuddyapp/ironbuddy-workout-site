@@ -84,6 +84,8 @@ const MONTHLY_2026_11 = "2026-11-01";
 const COMPARISON_FACTS_RECHECK = "2026-11-06";
 /** Pages close to Google's first page strengthened, with comparison sections and links (HQ job J-20261111-9). */
 const NEAR_PAGE_ONE = "2026-11-11";
+/** Monthly SEO pages of December 2026: the push pull split guide and a per-workout section on the sets guide. */
+const MONTHLY_2026_12 = "2026-12-01";
 
 export const pages = {
   home: {
@@ -456,7 +458,19 @@ export const pages = {
     summary: "Three-day and six-day Push Pull Legs layouts, what goes on each day, and how to track a PPL split.",
     keywords: { main: "push pull legs split", supporting: ["PPL", "6-day"] },
     published: PPL_ADDED,
-    modified: PPL_ADDED,
+    modified: MONTHLY_2026_12,
+  },
+  pushPull: {
+    path: "/guides/push-pull-split/",
+    kind: "guide",
+    label: "Push pull split",
+    title: "Push Pull Split: 4-Day Workout Plan and Tracking",
+    description:
+      "A push pull split trains presses one day and pulls the next, twice a week. The exercises on each day, where legs go, four weekly layouts, and how to track it.",
+    summary: "Two push and two pull days a week, legs shared between them: the exercises on each day and how to track a push pull split.",
+    keywords: { main: "push pull split", supporting: ["push pull split workout", "push pull split 4 day", "push pull split workout plan"] },
+    published: MONTHLY_2026_12,
+    modified: MONTHLY_2026_12,
   },
   upperLower: {
     path: "/guides/upper-lower-split/",
@@ -574,9 +588,9 @@ export const pages = {
     description:
       "How many sets per muscle group per week you need: what counts as a set, what the research suggests, how to spread sets over the week, and how to check your log.",
     summary: "What the research suggests for weekly sets per muscle, what counts as a set, and how to check your own week.",
-    keywords: { main: "how many sets per muscle group per week", supporting: ["sets per body part"] },
+    keywords: { main: "how many sets per muscle group per week", supporting: ["sets per body part", "how many sets per muscle group per workout", "how many sets per muscle group"] },
     published: TRAINING_GUIDES,
-    modified: KEYWORD_MAP,
+    modified: MONTHLY_2026_12,
   },
   logTechniques: {
     path: "/guides/drop-sets-supersets-rest-pause/",
