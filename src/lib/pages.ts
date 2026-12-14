@@ -434,7 +434,7 @@ export const pages = {
     label: "How to track progressive overload",
     title: "How to Track Progressive Overload: 2-for-2 Rule",
     description:
-      "How to track progressive overload: what to log each session, the 2-for-2 rule, double progression with an example, and a five-minute weekly review of each lift.",
+      "How to track progressive overload: what to log each session, the 2-for-2 rule, double progression with an example, and a five-minute weekly review.",
     summary: "A simple method for tracking progressive overload with sets, reps, weight, volume and 1RM.",
     keywords: { main: "how to track progressive overload", supporting: ["progressive overload log"] },
     published: UPDATED,
@@ -554,7 +554,7 @@ export const pages = {
     label: "Arnold split",
     title: "Arnold Split: 6-Day Plan With Sets and Reps",
     description:
-      "The Arnold split day by day: chest and back, shoulders and arms, legs, twice a week. Sets and reps for all 6 days, weekly sets per muscle, and a 5-day version.",
+      "Arnold split day by day: chest and back, shoulders and arms, legs, twice a week. Sets and reps for all 6 days, weekly sets per muscle, and a 5-day version.",
     summary: "Chest and back, shoulders and arms, legs, each twice a week: what goes on each day and how to track the Arnold split.",
     keywords: { main: "Arnold split", supporting: ["Arnold split workout", "what is the Arnold split", "Arnold split workout plan"] },
     published: SPLIT_GUIDES,
@@ -566,7 +566,7 @@ export const pages = {
     label: "Arnold split vs PPL",
     title: "Arnold Split vs PPL: Which to Pick and Why",
     description:
-      "Arnold split vs PPL: both run six days and train every muscle twice, grouped by body part or by movement. Sets per session, the hybrid week, and which to pick.",
+      "Arnold split vs PPL: both run six days and train every muscle twice, grouped by body part or by movement. Sets per session, the hybrid, and which to pick.",
     summary: "The Arnold split and Push Pull Legs side by side: grouping, session length, the hybrid, and how to track either.",
     keywords: { main: "Arnold split vs PPL", supporting: ["PPL x Arnold split", "Arnold split or PPL"] },
     published: MONTHLY_2026_11,
