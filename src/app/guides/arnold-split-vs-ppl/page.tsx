@@ -5,7 +5,7 @@ import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { RelatedLinks } from "@/components/RelatedLinks";
-import { WeekLayouts } from "@/components/SplitGuide";
+import { FactTable, WeekLayouts } from "@/components/SplitGuide";
 import type { WeekLayout } from "@/components/SplitGuide";
 import type { Faq } from "@/lib/content";
 import { pages } from "@/lib/pages";
@@ -44,6 +44,18 @@ const faqs: Faq[] = [
     question: "Is the Arnold split or PPL better for building muscle?",
     answer:
       "Neither has an edge on paper. Both train every muscle twice a week over six days, and the total sets per muscle can be the same. What differs is how the week feels: PPL keeps the pressing muscles together so each session is simpler, while the Arnold split pairs opposite movements so chest and back can alternate with short rests. Pick the one whose sessions you will finish, then progress the weights.",
+  },
+  {
+    id: "faq-arnold-actual-split",
+    question: "What was Arnold's actual split?",
+    answer:
+      "In his competition years in the 1970s, Arnold Schwarzenegger trained chest and back together, shoulders and arms together, and legs, each twice a week over six days, often with far more sets than people use today and sometimes twice a day. The modern Arnold split keeps that grouping at a volume most people can recover from.",
+  },
+  {
+    id: "faq-ppl-best-split",
+    question: "Is PPL the best gym split?",
+    answer:
+      "There is no single best split. PPL is popular because its days are easy to understand and it scales from three to six sessions. The best split for you is the one that fits the days you can train and that you keep running long enough to add weight; the training splits guide compares the common ones.",
   },
   {
     id: "faq-arnold-ppl-beginner",
@@ -94,6 +106,22 @@ export default function ArnoldSplitVsPplPage() {
             <li>Beginners: Push / Pull / Legs (3×). Six days of either split is for lifters who already recover well.</li>
           </BulletList>
         </Callout>
+
+        <ContentSection id="side-by-side" title="Arnold split vs PPL side by side">
+          <FactTable
+            caption="The Arnold split and Push Pull Legs compared on days, grouping and session style"
+            head={["", "Push Pull Legs", "Arnold split"]}
+            rows={[
+              ["Days a week", "6 (or 3)", "6 (or 5 or 3)"],
+              ["Grouped by", "Movement: push, pull, legs", "Body part: chest & back, shoulders & arms, legs"],
+              ["Each muscle trained", "Twice a week", "Twice a week"],
+              ["Chest and back", "Separate days", "Same day, alternated"],
+              ["Shoulders and arms", "Inside the push and pull days", "A day of their own"],
+              ["Session feel", "Shorter, one movement type", "Longer chest-and-back day"],
+              ["Start with it if", "You are newer or want simple days", "You recover well and like that pairing"],
+            ]}
+          />
+        </ContentSection>
 
         <ContentSection id="how-they-group" title="How each split groups the week">
           <p>

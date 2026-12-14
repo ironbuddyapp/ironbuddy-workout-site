@@ -5,7 +5,7 @@ import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { RelatedLinks } from "@/components/RelatedLinks";
-import { RunInIronBuddy, SplitDayTable, WeekLayouts } from "@/components/SplitGuide";
+import { FactTable, RunInIronBuddy, SplitDayTable, WeekLayouts } from "@/components/SplitGuide";
 import type { SplitDay, WeekLayout } from "@/components/SplitGuide";
 import type { Faq } from "@/lib/content";
 import { pages } from "@/lib/pages";
@@ -114,7 +114,32 @@ const layouts: WeekLayout[] = [
   },
 ];
 
+/** Direct working sets per week, counted from the six days above (A + B). */
+const weeklySets: string[][] = [
+  ["Chest", "8 + 7", "15"],
+  ["Back", "8 + 8", "16"],
+  ["Shoulders", "8 + 8", "16"],
+  ["Biceps", "5 + 5", "10"],
+  ["Triceps", "5 + 5", "10"],
+  ["Quads", "5 + 7", "12"],
+  ["Hamstrings", "6 + 3", "9"],
+  ["Glutes (hip thrust)", "0 + 3", "3"],
+  ["Calves", "3 + 3", "6"],
+];
+
 const faqs: Faq[] = [
+  {
+    id: "faq-arnold-works",
+    question: "Does the Arnold split work?",
+    answer:
+      "It trains every muscle twice a week with plenty of sets, which is a sound base for building muscle. Whether it works for you depends on recovery: six sessions a week is a lot. If your numbers keep rising from one A day to the next, it is working; if the B days get weaker week after week, run it five days a week or switch to Push Pull Legs.",
+  },
+  {
+    id: "faq-arnold-created",
+    question: "Who created the Arnold split?",
+    answer:
+      "It is named after Arnold Schwarzenegger, who trained chest with back, shoulders with arms, and legs, each twice a week, during his bodybuilding career in the 1970s. The name came later; lifters use it for that grouping, usually at far fewer sets than he did.",
+  },
   {
     id: "faq-arnold-why-chest-back",
     question: "Why train chest and back on the same day?",
@@ -129,9 +154,9 @@ const faqs: Faq[] = [
   },
   {
     id: "faq-arnold-five-days",
-    question: "Can I run it five days a week?",
+    question: "What is the 5-day Arnold split?",
     answer:
-      "Yes. Train five days, rest two, and carry on the next week from the day you stopped at. Each pairing then comes round a little less often than twice a week, which many people recover from better than six straight days. The weekly layouts above show it next to the six-day and three-day versions.",
+      "The same rotation over five training days: train five days, rest two, and carry on the next week from the day you stopped at. Each pairing then comes round a little less often than twice a week, which many people recover from better than six straight days. The weekly layouts above show it next to the six-day and three-day versions.",
   },
   {
     id: "faq-arnold-beginner",
@@ -192,6 +217,49 @@ export default function ArnoldSplitGuidePage() {
             spirit of the split. IronBuddy logs supersets as a set technique, so the pairing is kept
             with the set.
           </p>
+        </ContentSection>
+
+        <ContentSection id="weekly-sets" title="Weekly sets per muscle">
+          <p>
+            Added up from the six days above, the week comes to 97 working sets: 14 to 18 per
+            session. These are direct sets only. Shoulders and triceps also work in every press, and
+            glutes in the Romanian deadlifts, leg press and split squats.
+          </p>
+          <FactTable
+            caption="Direct working sets per muscle in one week of the six-day Arnold split preset"
+            head={["Muscle", "A day + B day", "Sets per week"]}
+            rows={weeklySets}
+          />
+          <p>
+            Most muscles land between 10 and 16 sets a week, inside the range the{" "}
+            <TextLink href={pages.setsPerWeek.path}>sets per muscle group guide</TextLink> describes.
+            Hamstrings and calves get less, so they are the first place to add a set if they lag.
+          </p>
+        </ContentSection>
+
+        <ContentSection id="pros-cons" title="Benefits and drawbacks">
+          <BulletList>
+            <li>
+              <Strong>Benefit: every muscle twice a week.</Strong> The A and B days repeat each area
+              with different exercises, so you get frequency and variety in the same week.
+            </li>
+            <li>
+              <Strong>Benefit: arms and shoulders get a fresh day.</Strong> They are trained when
+              they are not already tired from heavy pressing and rowing.
+            </li>
+            <li>
+              <Strong>Benefit: quick chest and back sessions.</Strong> Alternating a press with a pull
+              lets one muscle rest while the other works.
+            </li>
+            <li>
+              <Strong>Drawback: six days a week.</Strong> It takes time and recovery that many
+              people do not have. The five-day and three-day layouts below are the way out.
+            </li>
+            <li>
+              <Strong>Drawback: shoulders and triceps get work on four days.</Strong> Twice directly,
+              twice from pressing. Watch them for soreness and cut a set there first.
+            </li>
+          </BulletList>
         </ContentSection>
 
         <ContentSection id="weekly-layouts" title="Arnold split workout plan: four ways to lay out the week">

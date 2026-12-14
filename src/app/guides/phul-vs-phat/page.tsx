@@ -35,6 +35,12 @@ const layouts: WeekLayout[] = [
 
 const faqs: Faq[] = [
   {
+    id: "faq-phul-phat-meaning",
+    question: "What do PHUL and PHAT stand for?",
+    answer:
+      "PHUL is Power Hypertrophy Upper Lower: a four-day upper/lower split with one heavy and one higher-rep session for each half of the body. PHAT is Power Hypertrophy Adaptive Training, Layne Norton's five-day program: the same two heavy days, then three higher-rep days. Power means low reps with heavy weights; hypertrophy means more reps with moderate weights, aimed at muscle size.",
+  },
+  {
     id: "faq-phul-phat-which",
     question: "PHUL or PHAT: which should I run?",
     answer:
@@ -51,6 +57,12 @@ const faqs: Faq[] = [
     question: "Is PHUL or PHAT better for size?",
     answer:
       "PHAT gives the upper body more hypertrophy work, because its extra day splits back and shoulders from chest and arms. That only helps if you recover from five sessions. If the extra day leaves your power days weaker each week, PHUL with its three rest days will build more over months.",
+  },
+  {
+    id: "faq-phul-phat-bulking",
+    question: "Is PHUL or PHAT better for bulking?",
+    answer:
+      "A bulk is decided by what you eat; the program decides where the extra training goes. PHAT puts more hypertrophy sets on the upper body, PHUL leaves more rest days. Pick by how many days you can train and recover from, then keep the same program for the whole bulk so the numbers in your log compare week to week.",
   },
   {
     id: "faq-phul-phat-strength",

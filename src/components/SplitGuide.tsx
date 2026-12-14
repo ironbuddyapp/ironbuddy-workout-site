@@ -40,6 +40,40 @@ export function SplitDayTable({ days, caption }: { days: SplitDay[]; caption: st
   );
 }
 
+/** A small table of facts: a header row, then one row per item with the first cell as the row header. */
+export function FactTable({ caption, head, rows }: { caption: string; head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-3xl border border-white/8 bg-surface">
+      <table className="w-full border-collapse text-left text-sm">
+        <caption className="sr-only">{caption}</caption>
+        <thead>
+          <tr className="border-b border-white/8 bg-white/[0.02] text-xs font-semibold uppercase tracking-[0.16em] text-muted">
+            {head.map((cell) => (
+              <th key={cell} scope="col" className="px-3 py-3 sm:px-5">
+                {cell}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([first, ...rest], index) => (
+            <tr key={first} className={index !== rows.length - 1 ? "border-b border-white/8" : undefined}>
+              <th scope="row" className="px-3 py-3 align-top font-medium text-white sm:px-5">
+                {first}
+              </th>
+              {rest.map((cell, cellIndex) => (
+                <td key={cellIndex} className="px-3 py-3 align-top leading-relaxed sm:px-5">
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export type WeekLayout = { name: string; week: string; fits: string };
 
 /** Ways to lay the split over a calendar week. */

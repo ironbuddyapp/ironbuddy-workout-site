@@ -5,7 +5,7 @@ import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { RelatedLinks } from "@/components/RelatedLinks";
-import { RunInIronBuddy, SplitDayTable, WeekLayouts } from "@/components/SplitGuide";
+import { FactTable, RunInIronBuddy, SplitDayTable, WeekLayouts } from "@/components/SplitGuide";
 import type { SplitDay, WeekLayout } from "@/components/SplitGuide";
 import type { Faq } from "@/lib/content";
 import { pages } from "@/lib/pages";
@@ -77,6 +77,24 @@ const faqs: Faq[] = [
       "Light enough that you finish all 50 reps with the same weight and clean form. In the original, 50–60% of the training max. In this version, start around half of what you used for the main sets and add a little when all five sets of ten feel easy. The volume is the point, not the load.",
   },
   {
+    id: "faq-531-works",
+    question: "Does 5/3/1 Boring But Big work?",
+    answer:
+      "It is one of the most widely run 5/3/1 templates, because it pairs a little heavy work with a lot of easier volume on the same lift. Like any program, it works when you finish the reps and recover between sessions. Your log answers the question for you: the main lift should creep up and the 5×10 should get easier at the same weight.",
+  },
+  {
+    id: "faq-531-hypertrophy",
+    question: "Is 5/3/1 BBB good for hypertrophy?",
+    answer:
+      "The 5×10 is the hypertrophy part: fifty reps of one big lift at a moderate weight, on top of the main sets. That is the reason the template exists. Add the assistance work for the muscles the main lift misses, such as rows and pulldowns on the bench day, and the week covers the whole body.",
+  },
+  {
+    id: "faq-531-volume",
+    question: "Is 5/3/1 BBB enough volume?",
+    answer:
+      "For the main lifts, yes: each day has eight sets of one lift (three main, five of ten). The gaps are elsewhere, so the assistance exercises matter. In this three-day version every day ends with two or three of them; in the original, Wendler suggests 50 to 100 reps of assistance per category, such as push, pull and single-leg or core.",
+  },
+  {
     id: "faq-531-who",
     question: "Who is this version for?",
     answer:
@@ -122,6 +140,32 @@ export default function FiveThreeOneGuidePage() {
             (main lift, then 5×10 of it, then a little assistance) and runs it three days a week on
             machines and dumbbells with a normal 10–12 rep range. There are no percentages, waves or
             deloads to calculate. The questions below spell out the differences.
+          </p>
+        </ContentSection>
+
+        <ContentSection id="original-percentages" title="The original 5/3/1 weeks and percentages">
+          <p>
+            For reference, this is how Wendler&apos;s original sets the main lift. Every percentage is
+            of the <Strong>training max</Strong>, about 90% of your one-rep max. The last set of
+            weeks one to three is &quot;+&quot;: as many good reps as you can, at least the number
+            shown.
+          </p>
+          <FactTable
+            caption="The four weeks of Jim Wendler's original 5/3/1 cycle with the main-set percentages of the training max"
+            head={["Week", "Set 1", "Set 2", "Set 3"]}
+            rows={[
+              ["1: fives", "65% × 5", "75% × 5", "85% × 5+"],
+              ["2: threes", "70% × 3", "80% × 3", "90% × 3+"],
+              ["3: 5/3/1", "75% × 5", "85% × 3", "95% × 1+"],
+              ["4: deload", "40% × 5", "50% × 5", "60% × 5"],
+            ]}
+          />
+          <p>
+            Boring But Big then adds 5×10 of the same lift at 50 to 60% of the training max. After each
+            four-week cycle the training max goes up, by about 2.5 kg (5 lb) for bench and overhead press
+            and 5 kg (10 lb) for squat and deadlift. IronBuddy&apos;s preset leaves all of this out; if
+            you want it, build the four lifts as your own split and work out the weights from your
+            estimated 1RM.
           </p>
         </ContentSection>
 
