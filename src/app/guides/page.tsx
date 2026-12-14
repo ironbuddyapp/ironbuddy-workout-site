@@ -20,6 +20,7 @@ const guides = [
 ];
 const splitGuides = [
   pages.pushPullLegs,
+  pages.pushPull,
   pages.upperLower,
   pages.fullBody,
   pages.phul,

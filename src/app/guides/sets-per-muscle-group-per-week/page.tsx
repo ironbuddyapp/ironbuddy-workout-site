@@ -19,6 +19,13 @@ const ranges = [
   ["Advanced, or a lagging muscle", "14–20+", "Returns get smaller past this, and recovery gets harder."],
 ] as const;
 
+/** Per-workout sets for a weekly target of about 10–20, capped at the 8–10 set ceiling for one session. */
+const perWorkout = [
+  ["Once", "8–10", "Bro split: one body part a day"],
+  ["Twice", "5–10", "Upper Lower, push pull, six-day PPL"],
+  ["Three times", "3–7", "Full body three days a week"],
+] as const;
+
 /** The six areas Muscle Balance counts (src/lib/week-muscles.ts in the app). */
 const areas = [
   ["Chest", "Chest"],
@@ -189,6 +196,47 @@ export default function SetsPerWeekGuidePage() {
             <TextLink href={pages.pushPullLegs.path}>Push Pull Legs</TextLink> hits every muscle twice;
             a <TextLink href={pages.broSplit.path}>bro split</TextLink> once, with all the sets in one
             session. Both can work; the twice-a-week version is easier to do well.
+          </p>
+        </ContentSection>
+
+        <ContentSection id="per-workout" title="How many sets per muscle group per workout">
+          <p>
+            The number per workout follows from two others: your weekly target and how many times a
+            week you train that muscle. Divide the first by the second, then check the answer stays
+            under the eight-to-ten-set ceiling for one session.
+          </p>
+          <div className="overflow-hidden rounded-3xl border border-white/8 bg-surface">
+            <table className="w-full border-collapse text-left text-sm">
+              <caption className="sr-only">Hard sets per muscle group in one workout, by how often the muscle is trained each week</caption>
+              <thead>
+                <tr className="border-b border-white/8 bg-white/[0.02] text-xs font-semibold uppercase tracking-[0.16em] text-muted">
+                  <th scope="col" className="px-3 py-3 sm:px-5">Trained per week</th>
+                  <th scope="col" className="whitespace-nowrap px-3 py-3 sm:px-5">Sets per workout</th>
+                  <th scope="col" className="px-3 py-3 sm:px-5">Typical split</th>
+                </tr>
+              </thead>
+              <tbody>
+                {perWorkout.map(([times, sets, split], index) => (
+                  <tr key={times} className={index !== perWorkout.length - 1 ? "border-b border-white/8" : undefined}>
+                    <th scope="row" className="px-3 py-3 align-top font-medium text-white sm:px-5">{times}</th>
+                    <td className="px-3 py-3 align-top font-semibold text-primary sm:px-5">{sets}</td>
+                    <td className="px-3 py-3 align-top leading-relaxed sm:px-5">{split}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            These numbers assume an intermediate weekly target of about 10 to 20 sets; a beginner can
+            take the bottom of each range. Once a week is where the arithmetic breaks: a weekly target
+            of 16 does not fit in one good session, so either accept about ten or train the muscle
+            twice.
+          </p>
+          <p>
+            Per workout in total, across all muscles, most sessions land between about 15 and 25 hard
+            sets before the quality drops. IronBuddy&apos;s{" "}
+            <TextLink href={pages.pushPull.path}>Push / Pull (2×) preset</TextLink>, for example, has
+            15 to 17 working sets in each of its four sessions.
           </p>
         </ContentSection>
 

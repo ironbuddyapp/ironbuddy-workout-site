@@ -9,9 +9,11 @@ import {
   TextLink,
 } from "@/components/content";
 import { CtaBanner } from "@/components/CtaBanner";
+import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { RelatedLinks } from "@/components/RelatedLinks";
+import type { Faq } from "@/lib/content";
 import { pages } from "@/lib/pages";
 import { pageMetadata } from "@/lib/seo";
 import { pageGraph, trail } from "@/lib/structured-data";
@@ -27,12 +29,39 @@ const example = [
   { session: "5", weight: "62.5 kg", reps: "9, 8, 8", next: "Start climbing the range again" },
 ];
 
+const faqs: Faq[] = [
+  {
+    id: "faq-overload-what-to-log",
+    question: "What should I log every session to track progressive overload?",
+    answer:
+      "The exercise, the weight, and the reps of every set, with the date. That is enough to see overload. A short note helps when something was different, such as a new grip, poor sleep or a changed machine. Volume and estimated 1RM can be worked out from those numbers, so you never need to log them by hand.",
+  },
+  {
+    id: "faq-overload-how-often",
+    question: "How often should I increase the weight?",
+    answer:
+      "When the log says so, not on a calendar. With double progression that is when every set reaches the top of the rep range; with the 2-for-2 rule, when the last set beats the target by two reps in two sessions in a row. Beginners may add weight most weeks; experienced lifters often go weeks at the same load while the reps climb.",
+  },
+  {
+    id: "faq-overload-without-weight",
+    question: "Can you progressively overload without adding weight?",
+    answer:
+      "Yes. More reps at the same weight, an extra set, a slower lowering phase, a fuller range of motion or shorter rests all ask a little more of the muscle. Change one at a time and write it down, so you can tell which change made the difference.",
+  },
+  {
+    id: "faq-overload-app",
+    question: "Do I need an app to track progressive overload?",
+    answer:
+      "No. A notebook works if you write every set and look back at it. An app saves the arithmetic: it keeps last session's numbers next to today's, and draws volume and estimated 1RM over time. Use whichever you will keep using every session.",
+  },
+];
+
 export default function ProgressiveOverloadGuidePage() {
   const crumbs = trail(pages.home, pages.guides, pages.progressiveOverload);
 
   return (
     <main id="main">
-      <JsonLd data={pageGraph(pages.progressiveOverload, { trail: crumbs, article: true })} />
+      <JsonLd data={pageGraph(pages.progressiveOverload, { trail: crumbs, article: true, faqs })} />
       <PageHero
         trail={crumbs}
         eyebrow="Guide"
@@ -170,6 +199,31 @@ export default function ProgressiveOverloadGuidePage() {
           </p>
         </ContentSection>
 
+        <ContentSection id="two-for-two" title="The 2-for-2 rule: when to add weight">
+          <p>
+            The <Strong>2-for-2 rule</Strong> is a common rule of thumb from strength coaching for
+            deciding when a load is too light. If you can do two or more reps beyond your target on
+            the last set of an exercise, in two sessions in a row, add weight next time.
+          </p>
+          <BulletList>
+            <li>
+              <Strong>Example:</Strong> the plan says 3 sets of 8. On the last set you get 10 reps on
+              Monday and 10 again the following Monday. Two extra reps, two sessions running: go up
+              one small step.
+            </li>
+            <li>
+              <Strong>How it fits double progression:</Strong> both say the same thing in different
+              words. Double progression adds weight when every set reaches the top of the range; the
+              2-for-2 rule adds weight when the last set beats the target twice. Pick one and use it
+              for every lift.
+            </li>
+            <li>
+              <Strong>What the log needs:</Strong> the reps of every set, not only the best one, and
+              the date. Without both, you cannot tell whether the extra reps happened twice in a row.
+            </li>
+          </BulletList>
+        </ContentSection>
+
         <ContentSection id="volume-and-1rm" title="Reading volume and 1RM">
           <p>
             <Strong>Training volume</Strong> is commonly calculated as sets × reps × weight. Three
@@ -243,6 +297,10 @@ export default function ProgressiveOverloadGuidePage() {
             See every screen in the{" "}
             <TextLink href={pages.features.path}>IronBuddy feature tour</TextLink>.
           </p>
+        </ContentSection>
+
+        <ContentSection id="faq" title="Progressive overload questions">
+          <FaqList items={faqs} />
         </ContentSection>
 
         <Callout title="A note on safety">

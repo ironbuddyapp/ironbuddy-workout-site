@@ -84,6 +84,12 @@ const MONTHLY_2026_11 = "2026-11-01";
 const COMPARISON_FACTS_RECHECK = "2026-11-06";
 /** Pages close to Google's first page strengthened, with comparison sections and links (HQ job J-20261111-9). */
 const NEAR_PAGE_ONE = "2026-11-11";
+/** Four-week keyword review: PHAT split, workout history, no-account page, PHUL vs PHAT volume (D-5942, D-4073, D-8361, D-1594). */
+const KEYWORD_REVIEW = "2026-11-16";
+/** Monthly SEO pages of December 2026: the push pull split guide and a per-workout section on the sets guide. */
+const MONTHLY_2026_12 = "2026-12-01";
+/** Pages closest to Google's first page rewritten after a first-page competitor check (HQ job J-20261214-4). */
+const FIRST_PAGE_PUSH = "2026-12-14";
 
 export const pages = {
   home: {
@@ -145,9 +151,9 @@ export const pages = {
     description:
       "IronBuddy's workout summary shows each exercise against your last session (+2.5 kg, +2 reps), marks new personal records and sums the sets per muscle.",
     summary: "Every exercise against your last session, new records marked, the muscles worked and volume per muscle.",
-    keywords: { main: "workout summary", supporting: ["compare with last time", "volume"] },
+    keywords: { main: "workout summary", supporting: ["workout history", "workout history app", "compare with last time", "volume"] },
     published: RELEASE_203,
-    modified: KEYWORD_MAP,
+    modified: KEYWORD_REVIEW,
     images: ["/screenshots/ironbuddy-workout-summary.webp"],
   },
   progressCharts: {
@@ -254,14 +260,14 @@ export const pages = {
   privacyFocused: {
     path: "/privacy-focused-fitness-app/",
     kind: "product",
-    label: "Privacy-focused fitness app",
-    title: "Privacy-Focused Fitness App With Local Data",
+    label: "Workout app, no account",
+    title: "Workout App, No Account: Your Data Stays Local",
     description:
-      "IronBuddy is a privacy-focused fitness app: no account, no ads, no third-party analytics SDKs and no cloud sync. Your workout data is stored on your device.",
+      "IronBuddy is a workout app, no account needed: no sign-up, no ads, no third-party analytics SDKs and no cloud sync. Your workout data is stored on your device.",
     summary: "What IronBuddy stores, where copies can exist, which permissions it uses, and how to delete your data.",
-    keywords: { main: "privacy-focused fitness app", supporting: ["no account", "local data"] },
+    keywords: { main: "workout app no account", supporting: ["fitness app no account", "privacy-focused fitness app", "local data"] },
     published: UPDATED,
-    modified: IPHONE_PRIVACY,
+    modified: KEYWORD_REVIEW,
   },
   alternatives: {
     path: "/alternatives/",
@@ -426,13 +432,13 @@ export const pages = {
     path: "/guides/how-to-track-progressive-overload/",
     kind: "guide",
     label: "How to track progressive overload",
-    title: "How to Track Progressive Overload (Simple Guide)",
+    title: "How to Track Progressive Overload: 2-for-2 Rule",
     description:
-      "Learn how to track progressive overload with sets, reps, weight and 1RM. Includes a double progression example and a simple weekly review routine.",
+      "How to track progressive overload: what to log each session, the 2-for-2 rule, double progression with an example, and a five-minute weekly review.",
     summary: "A simple method for tracking progressive overload with sets, reps, weight, volume and 1RM.",
     keywords: { main: "how to track progressive overload", supporting: ["progressive overload log"] },
     published: UPDATED,
-    modified: KEYWORD_MAP,
+    modified: FIRST_PAGE_PUSH,
   },
   logWorkouts: {
     path: "/guides/how-to-log-workouts/",
@@ -456,7 +462,19 @@ export const pages = {
     summary: "Three-day and six-day Push Pull Legs layouts, what goes on each day, and how to track a PPL split.",
     keywords: { main: "push pull legs split", supporting: ["PPL", "6-day"] },
     published: PPL_ADDED,
-    modified: PPL_ADDED,
+    modified: MONTHLY_2026_12,
+  },
+  pushPull: {
+    path: "/guides/push-pull-split/",
+    kind: "guide",
+    label: "Push pull split",
+    title: "Push Pull Split: 4-Day Workout Plan and Tracking",
+    description:
+      "A push pull split trains presses one day and pulls the next, twice a week. The exercises on each day, where legs go, four weekly layouts, and how to track it.",
+    summary: "Two push and two pull days a week, legs shared between them: the exercises on each day and how to track a push pull split.",
+    keywords: { main: "push pull split", supporting: ["push pull split workout", "push pull split 4 day", "push pull split workout plan"] },
+    published: MONTHLY_2026_12,
+    modified: MONTHLY_2026_12,
   },
   upperLower: {
     path: "/guides/upper-lower-split/",
@@ -502,21 +520,21 @@ export const pages = {
     description:
       "The PHAT workout explained: Layne Norton's five-day Power Hypertrophy Adaptive Training split, what each day trains, who it suits, and how to log it.",
     summary: "The five-day Power Hypertrophy Adaptive Training split: what each day trains, who it suits, and how to track it.",
-    keywords: { main: "PHAT workout", supporting: ["Layne Norton", "PHAT routine"] },
+    keywords: { main: "PHAT workout", supporting: ["PHAT split", "Layne Norton", "PHAT routine"] },
     published: SPLIT_GUIDES,
-    modified: KEYWORD_MAP,
+    modified: KEYWORD_REVIEW,
   },
   phulVsPhat: {
     path: "/guides/phul-vs-phat/",
     kind: "guide",
     label: "PHUL vs PHAT",
-    title: "PHUL vs PHAT: Four Days or Five, Who It Suits",
+    title: "PHUL vs PHAT: Which Split? Days, Sets and Time",
     description:
-      "PHUL vs PHAT: both pair heavy power days with higher-rep hypertrophy days, in four sessions or five. How they differ, who each suits, and how to track them.",
+      "PHUL vs PHAT compared: four days or five, weekly sets per muscle, time in the gym and who each suits, with a quick pick for beginners, size and strength.",
     summary: "PHUL and PHAT side by side: the shared power days, the extra hypertrophy day, who each suits, and how to track them.",
     keywords: { main: "PHUL vs PHAT", supporting: ["PHUL or PHAT", "PHUL vs PHAT vs PPL"] },
     published: MONTHLY_2026_11,
-    modified: NEAR_PAGE_ONE,
+    modified: FIRST_PAGE_PUSH,
   },
   broSplit: {
     path: "/guides/bro-split/",
@@ -534,37 +552,37 @@ export const pages = {
     path: "/guides/arnold-split/",
     kind: "guide",
     label: "Arnold split",
-    title: "Arnold Split: 6-Day Workout Plan and Tracking",
+    title: "Arnold Split: 6-Day Plan With Sets and Reps",
     description:
-      "The Arnold split explained: chest and back, shoulders and arms, then legs, each twice a week. The exercises on each day, who it suits, and how to track it.",
+      "Arnold split day by day: chest and back, shoulders and arms, legs, twice a week. Sets and reps for all 6 days, weekly sets per muscle, and a 5-day version.",
     summary: "Chest and back, shoulders and arms, legs, each twice a week: what goes on each day and how to track the Arnold split.",
     keywords: { main: "Arnold split", supporting: ["Arnold split workout", "what is the Arnold split", "Arnold split workout plan"] },
     published: SPLIT_GUIDES,
-    modified: NEAR_PAGE_ONE,
+    modified: FIRST_PAGE_PUSH,
   },
   arnoldVsPpl: {
     path: "/guides/arnold-split-vs-ppl/",
     kind: "guide",
     label: "Arnold split vs PPL",
-    title: "Arnold Split vs PPL: Which Six-Day Split?",
+    title: "Arnold Split vs PPL: Which to Pick and Why",
     description:
-      "Arnold split vs PPL: both run six days with every muscle twice, grouped by body part or by movement. How they differ, the PPL x Arnold hybrid, who each suits.",
+      "Arnold split vs PPL: both run six days and train every muscle twice, grouped by body part or by movement. Sets per session, the hybrid, and which to pick.",
     summary: "The Arnold split and Push Pull Legs side by side: grouping, session length, the hybrid, and how to track either.",
     keywords: { main: "Arnold split vs PPL", supporting: ["PPL x Arnold split", "Arnold split or PPL"] },
     published: MONTHLY_2026_11,
-    modified: NEAR_PAGE_ONE,
+    modified: FIRST_PAGE_PUSH,
   },
   fiveThreeOne: {
     path: "/guides/531-boring-but-big/",
     kind: "guide",
     label: "5/3/1 Boring But Big",
-    title: "5/3/1 Boring But Big: A Simple 3-Day Version",
+    title: "5/3/1 Boring But Big: 3 Days a Week, Simplified",
     description:
-      "A simplified 5/3/1 Boring But Big: three days a week, a main lift then 5×10 of the same lift. How it differs from the original, and how to run and track it.",
+      "5/3/1 Boring But Big on three days a week: a main lift, then 5×10 of it. Wendler's percentages and training max, the simpler version, and how to track it.",
     summary: "A three-day take on 5/3/1 Boring But Big: a main lift then 5×10 of it, how it differs from the original, and how to track it.",
     keywords: { main: "5/3/1 Boring But Big", supporting: ["BBB", "3-day"] },
     published: SPLIT_GUIDES,
-    modified: KEYWORD_MAP,
+    modified: FIRST_PAGE_PUSH,
   },
   setsPerWeek: {
     path: "/guides/sets-per-muscle-group-per-week/",
@@ -574,9 +592,9 @@ export const pages = {
     description:
       "How many sets per muscle group per week you need: what counts as a set, what the research suggests, how to spread sets over the week, and how to check your log.",
     summary: "What the research suggests for weekly sets per muscle, what counts as a set, and how to check your own week.",
-    keywords: { main: "how many sets per muscle group per week", supporting: ["sets per body part"] },
+    keywords: { main: "how many sets per muscle group per week", supporting: ["sets per body part", "how many sets per muscle group per workout", "how many sets per muscle group"] },
     published: TRAINING_GUIDES,
-    modified: KEYWORD_MAP,
+    modified: MONTHLY_2026_12,
   },
   logTechniques: {
     path: "/guides/drop-sets-supersets-rest-pause/",
