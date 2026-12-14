@@ -158,6 +158,11 @@ export default function PushPullLegsGuidePage() {
             If you miss a day, do that day next time instead of skipping to the following one. The
             order matters more than the weekday.
           </p>
+          <p>
+            Training four days a week? A{" "}
+            <TextLink href={pages.pushPull.path}>push pull split</TextLink> folds the leg work into the
+            push and pull days, so four sessions train every muscle twice.
+          </p>
         </ContentSection>
 
         <ContentSection id="tracking" title="How to track a PPL split">
