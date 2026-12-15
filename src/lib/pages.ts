@@ -81,7 +81,7 @@ const KEYWORD_MAP = "2026-10-21";
 const IPHONE_PRIVACY = "2026-10-27";
 /** Monthly SEO pages of November 2026: two split comparison guides and the StrongLifts alternative. */
 const MONTHLY_2026_11 = "2026-11-01";
-const COMPARISON_FACTS_RECHECK = "2026-11-06";
+const COMPARISON_FACTS_RECHECK = "2026-12-15";
 /** Pages close to Google's first page strengthened, with comparison sections and links (HQ job J-20261111-9). */
 const NEAR_PAGE_ONE = "2026-11-11";
 /** Four-week keyword review: PHAT split, workout history, no-account page, PHUL vs PHAT volume (D-5942, D-4073, D-8361, D-1594). */
