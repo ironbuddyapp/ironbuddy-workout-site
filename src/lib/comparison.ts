@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site";
  * English Google Play pages. Re-check them, and bump `checkedOn` and the page's `modified` date, before changing
  * any of them. Leave a fact out rather than guess it.
  */
-export const checkedOn = "2026-11-06";
+export const checkedOn = "2026-12-15";
 
 const play = (id: string) => `https://play.google.com/store/apps/details?id=${id}`;
 
@@ -45,7 +45,7 @@ export const comparedApps: ComparedApp[] = [
       adsLabel: "None",
       dataCollected: "No data collected",
       dataShared: "No data shared",
-      lastUpdated: "2 Nov 2026",
+      lastUpdated: "9 Dec 2026",
     },
     pricing: {
       text: `Free to download with a ${siteConfig.freeTrialDays}-day free trial. After the trial, a one-time purchase is required to keep logging and editing. No subscription.`,
@@ -63,7 +63,7 @@ export const comparedApps: ComparedApp[] = [
       adsLabel: "None",
       dataCollected: "Personal info, photos and videos, and 4 others",
       dataShared: "No data shared",
-      lastUpdated: "27 Oct 2026",
+      lastUpdated: "10 Dec 2026",
     },
     pricing: {
       text: "Hevy describes itself as a free workout tracker for iOS and Android. Google Play lists in-app purchases. Its Pro prices are not shown here.",
@@ -84,7 +84,7 @@ export const comparedApps: ComparedApp[] = [
       adsLabel: "None",
       dataCollected: "Personal info, health and fitness, and 3 others",
       dataShared: "No data shared",
-      lastUpdated: "4 Nov 2026",
+      lastUpdated: "4 Dec 2026",
     },
     pricing: {
       text: "Strong PRO is bought through in-app purchase on Google Play. Strong's help center says prices vary between regions and does not list them.",
@@ -123,7 +123,7 @@ export const comparedApps: ComparedApp[] = [
       adsLabel: "None",
       dataCollected: "Location, personal info, and 5 others",
       dataShared: "No data shared",
-      lastUpdated: "4 Nov 2026",
+      lastUpdated: "11 Dec 2026",
     },
     pricing: {
       text: "A free plan, and a paid JEFIT Elite subscription, monthly or yearly.",
@@ -139,9 +139,9 @@ export const comparedApps: ComparedApp[] = [
     play: {
       inAppPurchases: "Yes",
       adsLabel: "None",
-      dataCollected: "No data collected",
-      dataShared: "May share personal info",
-      lastUpdated: "28 Oct 2026",
+      dataCollected: "Personal info and device or other IDs",
+      dataShared: "No data shared",
+      lastUpdated: "13 Dec 2026",
     },
     pricing: {
       text: "The app and its 14,000+ program library are free. Boostcamp Pro is a paid subscription, yearly with a free trial or monthly without one.",
