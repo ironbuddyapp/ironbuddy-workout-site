@@ -42,7 +42,7 @@ export const siteConfig = {
   githubUrl: "https://github.com/ironbuddyapp",
   instagramUrl: "https://www.instagram.com/ironbuddy_app/",
   tiktokUrl: "https://www.tiktok.com/@ironbuddyapp",
-  youtubeUrl: "https://www.youtube.com/@IronBuddyApp",
+  youtubeUrl: "https://www.youtube.com/@IronBuddyApps",
   /**
    * The two-minute tour on YouTube (also the promo video on the Play listing). The site links to it and
    * serves its own thumbnail; it is never embedded, so no request goes to Google until a visitor clicks.
