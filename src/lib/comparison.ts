@@ -139,8 +139,8 @@ export const comparedApps: ComparedApp[] = [
     play: {
       inAppPurchases: "Yes",
       adsLabel: "None",
-      dataCollected: "No data collected",
-      dataShared: "May share personal info",
+      dataCollected: "Personal info and device or other IDs",
+      dataShared: "No data shared",
       lastUpdated: "13 Dec 2026",
     },
     pricing: {
