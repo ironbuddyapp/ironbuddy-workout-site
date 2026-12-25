@@ -15,8 +15,8 @@ export function MobileInstallBar() {
           showAppStoreBadge && "items-start gap-3",
         )}
       >
-        <GooglePlayButton compact={showAppStoreBadge} />
         <AppStoreBadge compact />
+        <GooglePlayButton compact={showAppStoreBadge} />
       </div>
     </div>
   );

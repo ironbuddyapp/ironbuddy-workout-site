@@ -29,8 +29,8 @@ export function Download() {
                 workouts are stored on your phone, ready every time you walk into the gym.
               </p>
               <div className={withBadge("mt-8 flex items-start justify-center gap-3", "mt-8 flex justify-center")}>
-                <GooglePlayButton lazy compact={showAppStoreBadge} />
                 <AppStoreBadge lazy compact />
+                <GooglePlayButton lazy compact={showAppStoreBadge} />
               </div>
               {iphoneListingLive ? null : <p className="mt-3 text-xs text-muted sm:text-sm">{iphoneSoonText}</p>}
               <div className="mx-auto mt-6 max-w-md sm:mt-8">

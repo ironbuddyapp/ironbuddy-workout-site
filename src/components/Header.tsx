@@ -120,8 +120,8 @@ export function Header({
         </nav>
 
         <div className={appStoreBadge ? "hidden lg:flex lg:items-start lg:gap-3" : "hidden lg:block"}>
-          <GooglePlayButton compact />
           {appStoreBadge}
+          <GooglePlayButton compact />
         </div>
 
         <button
@@ -156,8 +156,8 @@ export function Header({
             </NavLink>
           ))}
           <div className={appStoreBadgeMenu ? "flex items-start justify-center gap-3 px-4 pt-4" : "flex justify-center px-4 pt-4"}>
-            <GooglePlayButton lazy compact={!!appStoreBadgeMenu} />
             {appStoreBadgeMenu}
+            <GooglePlayButton lazy compact={!!appStoreBadgeMenu} />
           </div>
         </Container>
       </div>

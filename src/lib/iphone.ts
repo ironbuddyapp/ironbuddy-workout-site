@@ -8,13 +8,14 @@ import { siteConfig } from "@/lib/site";
  * Kept out of src/lib/site.ts on purpose: site.ts is bundled into client code (GooglePlayButton), so a new field
  * there would change every page's script files even with the switch off. Import this file from server code only.
  */
-export const iphoneListingLive = false as boolean;
+export const iphoneListingLive = true as boolean;
 
 /**
- * The App Store listing (the app's Apple ID is 6827257978). Empty until Mike says the app is live: the badge then
- * shows as a plain image without a link, and no App Store address appears anywhere on the site.
+ * The App Store listing (the app's Apple ID is 6827257978): the canonical address the public page gives, checked
+ * on 2026-12-25 (J-20261225-1). Empty means the badge shows as a plain image without a link and no App Store
+ * address appears anywhere on the site.
  */
-export const appStoreUrl = "" as string;
+export const appStoreUrl = "https://apps.apple.com/us/app/ironbuddy-workout-tracker/id6827257978" as string;
 
 /**
  * BADGE-ONLY SWITCH (Mike, 2026-10-27): shows the App Store badge, without a link, in the badge spots (home hero,
