@@ -237,9 +237,9 @@ export const pages = {
     path: "/offline-workout-tracker/",
     kind: "product",
     label: "Offline workout app",
-    title: "Offline Workout Tracker & Gym Log for Android",
+    title: "Offline Workout Tracker for Android & iPhone",
     description:
-      "IronBuddy is an offline workout tracker for Android. Log sets and reps with no signal, Wi-Fi or account, and keep your training data on your phone. No ads.",
+      "IronBuddy is an offline workout tracker for Android and iPhone. Log sets and reps with no signal, Wi-Fi or account, and keep your training data on your phone.",
     summary: "What works without a signal, what needs the internet, and how to keep an offline log safe.",
     keywords: { main: "offline workout tracker", supporting: ["offline gym log", "without internet"] },
     published: UPDATED,
@@ -275,7 +275,7 @@ export const pages = {
     label: "Workout app alternatives",
     title: "Workout App Alternatives: Strong, Hevy, FitNotes",
     description:
-      "Workout app alternatives to Strong, Hevy, FitNotes and JEFIT: IronBuddy is an Android workout tracker with offline use, no account, no ads and no subscription.",
+      "Workout app alternatives to Strong, Hevy, FitNotes and JEFIT: IronBuddy is a workout tracker for Android and iPhone, offline, no account, ads or subscription.",
     summary: "Who IronBuddy fits, who it does not, and a checklist for comparing any workout tracker.",
     keywords: { main: "workout app alternatives", supporting: ["Strong alternative", "Hevy alternative"] },
     published: UPDATED,
@@ -289,7 +289,7 @@ export const pages = {
     label: "Strong alternative",
     title: "Strong App Alternative: Offline 1RM & PR Tracker",
     description:
-      "Looking for a Strong app alternative on Android? IronBuddy tracks your 1RM, volume and PRs offline, with no account, no ads and no subscription.",
+      "Looking for a Strong app alternative? IronBuddy tracks your 1RM, volume and PRs offline on Android and iPhone, with no account, no ads and no subscription.",
     summary: "IronBuddy for lifters coming from Strong: strength tracking, switching steps, and how to compare.",
     keywords: { main: "Strong app alternative", supporting: ["offline", "1RM"] },
     published: ALTERNATIVES_SPLIT,
@@ -301,7 +301,7 @@ export const pages = {
     label: "Hevy alternative",
     title: "Hevy App Alternative: Offline Split Planner",
     description:
-      "Looking for a Hevy app alternative? IronBuddy plans your week with 10 built-in splits or your own and works offline on Android. No account, ads or subscription.",
+      "Looking for a Hevy app alternative? IronBuddy plans your week with 10 built-in splits or your own, offline on Android and iPhone. No account, no ads.",
     summary: "IronBuddy for lifters coming from Hevy: planning splits, switching steps, and how to compare.",
     keywords: { main: "Hevy app alternative", supporting: ["offline", "split", "Hevy alternative"] },
     published: ALTERNATIVES_SPLIT,
@@ -313,7 +313,7 @@ export const pages = {
     label: "FitNotes alternative",
     title: "FitNotes Alternative: Gym Log With Auto Backups",
     description:
-      "Looking for a FitNotes alternative? IronBuddy is an offline Android gym log that keeps an automatic backup file on your phone. No account, ads or subscription.",
+      "Looking for a FitNotes alternative? IronBuddy is an offline gym log that keeps an automatic backup file on your phone. No account, ads or subscription.",
     summary: "IronBuddy for lifters coming from FitNotes: backups and exports, switching steps, and how to compare.",
     keywords: { main: "FitNotes alternative", supporting: ["backup", "gym log"] },
     published: ALTERNATIVES_SPLIT,
@@ -325,7 +325,7 @@ export const pages = {
     label: "JEFIT alternative",
     title: "JEFIT Alternative: Offline 800+ Exercise Library",
     description:
-      "Looking for a JEFIT alternative? IronBuddy has an offline library of 800+ exercises with demos and filters, on Android, with no account, ads or subscription.",
+      "Looking for a JEFIT alternative? IronBuddy has an offline library of 800+ exercises with demos and filters, on Android and iPhone. No account, no ads.",
     summary: "IronBuddy for lifters coming from JEFIT: the exercise library, switching steps, and how to compare.",
     keywords: { main: "JEFIT alternative", supporting: ["exercise library", "offline"] },
     published: ALTERNATIVES_SPLIT,
@@ -337,7 +337,7 @@ export const pages = {
     label: "Boostcamp alternative",
     title: "Boostcamp Alternative: Offline Set-by-Set Log",
     description:
-      "Looking for a Boostcamp alternative? IronBuddy logs every set offline, with drop sets, supersets and notes, on Android. No account, no ads, no subscription.",
+      "Looking for a Boostcamp alternative? IronBuddy logs every set offline, with drop sets, supersets and notes, on Android and iPhone. No account, no ads.",
     summary: "IronBuddy for lifters coming from Boostcamp: set-by-set logging, switching steps, and how to compare.",
     keywords: { main: "Boostcamp alternative", supporting: ["program", "offline"] },
     published: MORE_ALTERNATIVES,
@@ -349,7 +349,7 @@ export const pages = {
     label: "Caliber alternative",
     title: "Caliber App Alternative: Lifts & Body Weight",
     description:
-      "Looking for a Caliber app alternative? IronBuddy tracks your lifts, body weight and body fat % offline on Android, with no account, no ads and no subscription.",
+      "Looking for a Caliber app alternative? IronBuddy tracks your lifts, body weight and body fat % offline, with no account, no ads and no subscription.",
     summary: "IronBuddy for lifters coming from Caliber: body weight and body fat tracking, switching steps, and how to compare.",
     keywords: { main: "Caliber app alternative", supporting: ["body weight", "offline"] },
     published: MORE_ALTERNATIVES,
@@ -361,7 +361,7 @@ export const pages = {
     label: "StrongLifts alternative",
     title: "StrongLifts App Alternative: Full Body Log",
     description:
-      "Looking for a StrongLifts app alternative? IronBuddy runs a full body plan and compares each lift with last time, offline on Android. No account, no ads.",
+      "Looking for a StrongLifts app alternative? IronBuddy runs a full body plan and compares each lift with last time, offline on Android and iPhone. No account.",
     summary: "IronBuddy for lifters coming from StrongLifts: a full body plan, adding weight each session, switching steps, and how to compare.",
     keywords: { main: "StrongLifts app alternative", supporting: ["StrongLifts 5x5 app alternative", "full body"] },
     published: MONTHLY_2026_11,
@@ -395,9 +395,9 @@ export const pages = {
     path: "/about/",
     kind: "about",
     label: "About",
-    title: "About Us: An Offline Android Gym Log App",
+    title: "About Us: Offline Gym Log App, Android & iPhone",
     description:
-      "IronBuddy is an Android workout tracker built on one idea: your training data belongs to you. See how it works, what it costs, and how to get in touch.",
+      "IronBuddy is a workout tracker for Android and iPhone built on one idea: your training data belongs to you. How it works, what it costs, how to reach us.",
     summary: "What IronBuddy is, how it is priced, how it handles data, and how to contact us.",
     keywords: null,
     published: UPDATED,
@@ -409,7 +409,7 @@ export const pages = {
     label: "Press kit",
     title: "Press Kit: App Icon, Screenshots & Fact Sheet",
     description:
-      "Download the IronBuddy press kit: a fact sheet, ready-to-use descriptions, the app icon and screenshots of the offline workout tracker for Android.",
+      "Download the IronBuddy press kit: a fact sheet, ready-to-use descriptions, the app icon and screenshots of the offline workout tracker for Android and iPhone.",
     summary: "Fact sheet, ready-to-use descriptions, the app icon and screenshots for writing about IronBuddy.",
     keywords: null,
     published: PRESS_ADDED,
