@@ -19,9 +19,9 @@ type Release = { version: string; id?: string; date?: string; title: string; not
  * gives the App Store release day. Facts from the iPhone app's App Store listing (ironbuddy-ios docs/store/LISTING.md).
  */
 const iphoneRelease: Release = {
-  version: "2.0.12 (iPhone)",
+  version: "iPhone",
   id: "iphone",
-  title: "The first iPhone release",
+  title: "IronBuddy: Workout Tracker on the App Store",
   notes: [
     <>IronBuddy: Workout Tracker is on the App Store for iPhone, with the same workout tracker as on Android: splits, set logging, progress charts, Muscle Balance and the library of 800+ exercises.</>,
     <>The {siteConfig.freeTrialDays}-day free trial and the one-time purchase go through the App Store, on your Apple ID. No subscription.</>,

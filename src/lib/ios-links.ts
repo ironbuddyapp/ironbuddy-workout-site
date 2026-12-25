@@ -5,13 +5,11 @@ import { siteConfig } from "@/lib/site";
 /*
  * iPhone store links for social bios (Mike, 2026-10-27): the same three sources as /get, /get-fb and /get-ig,
  * for the App Store only. Google Play has its own links (/get, /get-fb, /get-ig, /play*), so these pages show no
- * Google Play badge. The app is not live yet, so every visitor sees one page: Apple's badge as a plain image
- * (no link) and Apple's trademark line. No redirects, no price, no date.
+ * Google Play badge. Since the iPhone app is live (2026-12-25, J-20261225-1): iPhone and iPad count the visit and
+ * go straight to the App Store; everyone else sees Apple's badge as the link, with Apple's trademark line, and a
+ * click on it counts the same event. No price, no date.
  * Plain HTML outside the site layout: noindex, not in the sitemap, linked from nowhere. scripts/check-seo.mjs
  * skips the pages by their `ironbuddy-page: forward` meta tag.
- *
- * When Mike says the iPhone app is live and gives the App Store address (`appStoreUrl` in src/lib/iphone.ts, plus
- * Marketing's campaign tokens), the badge becomes the link and the "not available yet" line goes.
  */
 
 type IosLink = {
@@ -42,11 +40,33 @@ export const appleBadgeStyle = `<style>.appstore{display:block;margin:.5rem auto
 /** /get-ios, /get-ios-fb, /get-ios-ig. */
 export function iosLinkPage(name: IosLinkName) {
   const link = iosLinks[name];
+  // Runs before the page paints: iPhone and iPad (iPadOS reports itself as a Mac with a touch screen) see
+  // "Opening the App Store" instead of the badge.
+  const head = `${appleBadgeStyle}<script>
+(function () {
+  var ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) document.documentElement.className = "iphone";
+})();
+</script>
+`;
   const body = `<h1>${escapeHtml(siteConfig.fullName)}</h1>
+<p class="opening">Opening the App Store&hellip; <a href="${escapeHtml(appStoreUrl)}">Tap here if nothing happens</a></p>
+<div class="store">
 ${appStoreBadgeHtml()}
-<p>The iPhone app is on its way. It is not available to download yet.</p>
-${appleTrademarkHtml}`;
-  // There is no link to click, so the visit is counted when the page opens.
-  const script = `  count({ event: true, path: ${js(link.visitEvent)}, title: ${js(link.title)} });`;
-  return html(page({ title: siteConfig.fullName, head: appleBadgeStyle, body, script }));
+<p>On the App Store for iPhone.</p>
+${appleTrademarkHtml}
+</div>`;
+  // iPhone and iPad: count the visit, then leave (the same timings as /get). Others: count a click on the badge.
+  const script = `  var event = { event: true, path: ${js(link.visitEvent)}, title: ${js(link.title)} };
+  if (document.documentElement.className === "iphone") {
+    var done = false;
+    var go = function () { if (!done) { done = true; location.replace(${js(appStoreUrl)}); } };
+    count(event);
+    if (window.goatcounter && window.goatcounter.count) setTimeout(go, 250);
+    else gc.addEventListener("load", function () { setTimeout(go, 250); });
+    setTimeout(go, 1500);
+  } else {
+    document.querySelector(".badge").addEventListener("click", function () { count(event); });
+  }`;
+  return html(page({ title: siteConfig.fullName, head, body, script }));
 }
